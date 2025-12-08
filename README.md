@@ -1,12 +1,12 @@
 ## Normalized Convolutions
 
-PyTorch implementation of [Normalize Filters! Classical Wisdom for Deep Vision](https://arxiv.org/abs/2506.04401). This method enfornces weight normalization by separating the positive and negative weights, improving robustness to atmospheric transformations.
+PyTorch implementation of [Normalize Filters! Classical Wisdom for Deep Vision](https://arxiv.org/abs/2506.04401). This method enforces weight normalization by separating the positive and negative weights, improving robustness to atmospheric transformations.
 
-The core logic is implemented as `SuperConv2d` in `nconv.py`, and a utility function `replace_comv` is provided to automatically convert all convolutions in a PyTorch model.
+The core logic is implemented as `SuperConv2d` in `nconv.py`, and a utility function `replace_conv` is provided to automatically convert all convolutions in a PyTorch model.
 
 ## Basic Usage
 
-Below is and example using a standard PyTorch ResNet-24 model and converting all `Conv2d` layers to normalized convolutions:
+Below is and example using a standard PyTorch ResNet-34 model and converting all `Conv2d` layers to normalized convolutions:
 ```
 import torch
 from torchvision import models
